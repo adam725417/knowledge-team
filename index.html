@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="知識中樞 RPG 羊皮紙版：從 Data、Information、Knowledge 到 Wisdom，使用 NotebookLM 與 NUWA 建立製造業虛擬專家團隊。">
+  <title>知識中樞｜冒險者公會手冊</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page-grid">
+    <aside class="rail">
+      <div class="rail-frame">
+        <a class="rail-brand" href="#top">
+          <span class="brand-zh">知識中樞</span>
+          <span class="brand-sub">冒險者公會手冊</span>
+        </a>
+
+        <div class="player-card">
+          <div class="player-avatar">賢</div>
+          <div class="player-meta">
+            <b>玩家職業</b>
+            <span>公會知識鍊成師</span>
+          </div>
+          <div class="player-stats">
+            <div><small>主線</small><b>知識建隊</b></div>
+            <div><small>等級</small><b>LV 05</b></div>
+          </div>
+        </div>
+
+        <div class="guild-status">
+          <div class="guild-seal">G</div>
+          <div>
+            <small>公會名稱</small>
+            <b>Automation Knowledge Guild</b>
+            <span>知識來源可信度優先</span>
+          </div>
+        </div>
+
+        <nav class="rail-nav">
+          <a href="#hero"><span>Quest 00</span>啟程</a>
+          <a href="#intro"><span>Quest 01</span>知識世界觀</a>
+          <a href="#markdown"><span>Quest 02</span>知識卷軸</a>
+          <a href="#case"><span>Quest 03</span>公司副本</a>
+          <a href="#practice"><span>Quest 04</span>建隊實戰</a>
+          <a href="#closing"><span>Quest 05</span>終章</a>
+        </nav>
+
+        <div class="quest-info">
+          <div class="quest-label">公會委託</div>
+          <div class="quest-chip">把資料鍊成企業大腦</div>
+        </div>
+      </div>
+    </aside>
+
+    <main id="top" class="content">
+      <section id="hero" class="hero-panel parchment-panel">
+        <div class="hero-left">
+          <div class="chapter-kicker">公會委託 / Main Quest</div>
+          <h1>把 <span>資料碎片</span><br>鍊成 <span>企業大腦</span></h1>
+          <p class="hero-lead">
+            這不是單純介紹工具，而是一場知識養成任務。
+            你要從資料、資訊、知識到智慧一路升級，最後召喚出可以合作的虛擬專家團隊。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-fill" href="#intro">接受委託</a>
+            <a class="btn btn-line" href="downloads/自動化團隊.zip" download>領取公會素材包</a>
+          </div>
+          <div class="hero-caption">
+            任務說明：透過 <b>NotebookLM</b> 建立領域知識，再用 <b>NUWA</b> 蒸餾代表性專家，最後形成可合作的虛擬團隊。
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="quest-path">
+            <div class="path-line"></div>
+            <article class="quest-node data">
+              <div class="node-badge">I</div>
+              <div class="node-copy">
+                <h3>DATA</h3>
+                <p>蒐集原始訊號</p>
+              </div>
+            </article>
+            <article class="quest-node info">
+              <div class="node-badge">II</div>
+              <div class="node-copy">
+                <h3>INFORMATION</h3>
+                <p>整理成狀態資訊</p>
+              </div>
+            </article>
+            <article class="quest-node knowledge">
+              <div class="node-badge">III</div>
+              <div class="node-copy">
+                <h3>KNOWLEDGE</h3>
+                <p>形成可重複使用的規則</p>
+              </div>
+            </article>
+            <article class="quest-node wisdom">
+              <div class="node-badge">IV</div>
+              <div class="node-copy">
+                <h3>WISDOM</h3>
+                <p>做出更好的選擇</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="intro" class="chapter parchment-panel">
+        <div class="chapter-head">
+          <div class="chapter-no">01</div>
+          <div>
+            <div class="chapter-kicker">Guild Chapter 01 / 世界觀</div>
+            <h2>Data → Information → Knowledge → Wisdom</h2>
+            <p>如果只收集資料，你只拿到素材；真正能形成能力的，是把素材練成知識，最後再用智慧做選擇。</p>
+          </div>
+        </div>
+
+        <div class="dikw-stage">
+          <div class="axis">
+            <div class="axis-title">升級路線</div>
+            <div class="axis-line"></div>
+            <div class="axis-dot">I</div>
+            <div class="axis-dot">II</div>
+            <div class="axis-dot">III</div>
+            <div class="axis-dot">IV</div>
+          </div>
+
+          <div class="stage-cards">
+            <article class="stage-card">
+              <div class="stage-top">
+                <span class="index">Stage I</span>
+                <h3>資料 Data</h3>
+              </div>
+              <p class="summary">原始記錄，回答的是「現場發生了什麼？」</p>
+              <div class="box">
+                <b>製造業例子</b>
+                <p>溫度、速度、電流、Alarm Code、工單號、設備狀態。</p>
+              </div>
+              <div class="box compact">
+                <b>工作階段</b>
+                <p>設備、感測器、PLC、MES、資料擷取、資料庫。</p>
+              </div>
+            </article>
+
+            <article class="stage-card">
+              <div class="stage-top">
+                <span class="index">Stage II</span>
+                <h3>資訊 Information</h3>
+              </div>
+              <p class="summary">把資料整理成看得懂的狀態，回答的是「現在有什麼變化？」</p>
+              <div class="box">
+                <b>製造業例子</b>
+                <p>日產量、停機次數、異常排行、趨勢圖、稼動率、良率。</p>
+              </div>
+              <div class="box compact">
+                <b>工作階段</b>
+                <p>報表、看板、監控、統計、彙總分析、趨勢觀察。</p>
+              </div>
+            </article>
+
+            <article class="stage-card accent">
+              <div class="stage-top">
+                <span class="index">Stage III</span>
+                <h3>知識 Knowledge</h3>
+              </div>
+              <p class="summary">知道為什麼以及接下來該怎麼做，這一層才開始真正形成企業能力。</p>
+              <div class="box">
+                <b>製造業例子</b>
+                <p>設備停在哪一步先看什麼、哪些 Interlock 會阻擋、某類異常應怎麼排查、最佳作業原則。</p>
+              </div>
+              <div class="box compact">
+                <b>工作階段</b>
+                <p>SOP、案例庫、設計規則、故障排除、專家經驗、作業方法。</p>
+              </div>
+            </article>
+
+            <article class="stage-card">
+              <div class="stage-top">
+                <span class="index">Stage IV</span>
+                <h3>智慧 Wisdom</h3>
+              </div>
+              <p class="summary">知道「現在該選哪一條路」，回答的是「怎麼做出比較好的決策？」</p>
+              <div class="box">
+                <b>製造業例子</b>
+                <p>先停機還是降速？該改 PLC、改維護制度，還是重做 IT / OT 架構？資源該先投哪裡？</p>
+              </div>
+              <div class="box compact">
+                <b>工作階段</b>
+                <p>改善決策、投資排序、風險取捨、管理判斷、策略選擇。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="manufacturing-map">
+          <div class="map-head">
+            <h3>對照製造業，這四個名詞其實像四個技能層級</h3>
+            <p>把今天課程濃縮成一句話：<b>企業真正要打造的，不只是資料蒐集系統，而是可傳承的知識體系。</b></p>
+          </div>
+          <div class="map-grid">
+            <div><span>設備層</span><b>Data</b><small>收集現場訊號</small></div>
+            <div><span>報表層</span><b>Information</b><small>把數字整理成狀態</small></div>
+            <div><span>方法層</span><b>Knowledge</b><small>留下規則、案例與經驗</small></div>
+            <div><span>決策層</span><b>Wisdom</b><small>讓主管與工程師做更好判斷</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="markdown" class="chapter parchment-panel">
+        <div class="chapter-head">
+          <div class="chapter-no">02</div>
+          <div>
+            <div class="chapter-kicker">Guild Chapter 02 / 知識卷軸</div>
+            <h2>為什麼 Markdown 像最適合 AI 的知識卷軸？</h2>
+            <p>白話來說：因為 Markdown 同時適合人讀、適合 AI 讀，也適合後續搬到其他工具繼續使用。</p>
+          </div>
+        </div>
+
+        <div class="md-board">
+          <div class="md-left">
+            <div class="md-caption">範例卷軸</div>
+            <pre><code># PLC Alarm 診斷原則
+
+## 適用情境
+設備無 Fault Message 停止。
+
+## 先確認
+1. Machine State
+2. Sequence Step
+3. Interlock
+4. Reset 清除了什麼
+
+## 邊界
+沒有現場 I/O 與程式碼時，
+不可直接猜 Root Cause。</code></pre>
+          </div>
+          <div class="md-right">
+            <div class="reason-card">
+              <span>01</span>
+              <div>
+                <b>結構清楚</b>
+                <p>標題、段落、清單層次明確，AI 比較不容易讀錯規則與案例。</p>
+              </div>
+            </div>
+            <div class="reason-card">
+              <span>02</span>
+              <div>
+                <b>少版面雜訊</b>
+                <p>不像 Word 或 PDF 充滿版頭版尾與浮動排版，更接近純知識內容。</p>
+              </div>
+            </div>
+            <div class="reason-card">
+              <span>03</span>
+              <div>
+                <b>適合切段</b>
+                <p>做 RAG、Skill、知識庫時，可以依標題自然拆分。</p>
+              </div>
+            </div>
+            <div class="reason-card">
+              <span>04</span>
+              <div>
+                <b>版本管理容易</b>
+                <p>誰改了規則、補了哪個案例，很容易追蹤。</p>
+              </div>
+            </div>
+            <div class="reason-card">
+              <span>05</span>
+              <div>
+                <b>方便跨工具搬移</b>
+                <p>NotebookLM 可以整理成 MD，NUWA 與 Claude Code 的 Skill 也能直接承接。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="md-warning">
+          <b>重點不是把所有東西都改成 Markdown。</b>
+          原始證據仍可保留 PDF、圖片、Word、Excel；但若要把知識交給 AI 長期使用，用 Markdown 做知識母版通常最穩。
+        </div>
+      </section>
+
+      <section id="case" class="chapter parchment-panel">
+        <div class="chapter-head">
+          <div class="chapter-no">03</div>
+          <div>
+            <div class="chapter-kicker">Guild Chapter 03 / 實戰委託</div>
+            <h2>回到現場：從一次 AI 實戰，反推企業真正該留下的知識</h2>
+            <p>不是看用了什麼酷炫工具，而是看：哪些內容若整理好，下一個工廠也能直接複用。</p>
+          </div>
+        </div>
+
+        <div class="case-layout">
+          <article class="case-sheet">
+            <div class="sheet-tag">Company Dungeon</div>
+            <h3>鋼鐵無國界｜智能製造處 東南亞巡迴的 AI 實戰與洞察</h3>
+            <p>請使用公司帳號登入 SharePoint 檢視原始內容。這一段先作為教學導讀入口。</p>
+            <a class="btn btn-fill" href="https://walsinsmc.sharepoint.com/sites/walsin.people/SitePages/%E9%8B%BC%E9%90%B5%E7%84%A1%E5%9C%8B%E7%95%8C_%E6%99%BA%E8%83%BD%E8%A3%BD%E9%80%A0%E8%99%95%20%E6%9D%B1%E5%8D%97%E4%BA%9E%E5%B7%A1%E8%BF%B4%E7%9A%84AI%E5%AF%A6%E6%88%B0%E8%88%87%E6%B4%9E%E5%AF%9F.aspx?d=w0a86b000f8354c5596323374e5724b4c&csf=1&web=1&e=v2Pmp9&CID=a2847ebf-d457-447e-8be4-0df527c27573" target="_blank" rel="noopener">開啟公司案例</a>
+          </article>
+
+          <article class="case-sheet questions">
+            <h4>攻略這個副本時，只抓四件事</h4>
+            <ol>
+              <li>現場真正的問題是什麼？</li>
+              <li>解法依賴哪些資料、文件與人的經驗？</li>
+              <li>哪些東西值得整理成 SOP、規則、案例或 Skill？</li>
+              <li>如果另一個工廠遇到類似問題，哪些知識能直接複用？</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section id="practice" class="chapter parchment-panel">
+        <div class="chapter-head">
+          <div class="chapter-no">04</div>
+          <div>
+            <div class="chapter-kicker">Guild Chapter 04 / 組隊實戰</div>
+            <h2>NotebookLM + NUWA：打造你的知識冒險隊</h2>
+            <p>今天不是做一個萬能 AI，而是組出一支 <b>有知識範圍、有來源、有邊界</b> 的專家團隊。</p>
+          </div>
+        </div>
+
+        <div class="pipeline">
+          <div class="pipeline-col">
+            <div class="pipeline-title">第一段：NotebookLM</div>
+            <div class="pipeline-card">
+              <h3>先建立「這個角色知道什麼」</h3>
+              <p>NotebookLM 的工作，是把來源整理成乾淨、可追溯的領域知識，而不是先扮演專家。</p>
+              <ul>
+                <li>00_Source_Audit</li>
+                <li>01_Role_Scope</li>
+                <li>02_Knowledge_Map</li>
+                <li>03_Explicit_Knowledge</li>
+                <li>04_Conflict_and_Gaps</li>
+                <li>05_NUWA_Handoff</li>
+              </ul>
+              <div class="pipeline-note">最後交付的是 handoff-package.md。</div>
+            </div>
+          </div>
+
+          <div class="pipeline-divider">➜</div>
+
+          <div class="pipeline-col">
+            <div class="pipeline-title">第二段：NUWA</div>
+            <div class="pipeline-card">
+              <h3>再建立「這個角色怎麼思考」</h3>
+              <p>NUWA 把代表人物的公開專業資料蒸餾成 Expert Skill：Mental Models、判斷方式、反模式、邊界與表達特徵。</p>
+              <div class="brain-equation">
+                <div><span>Domain Brain</span><b>NotebookLM Handoff</b></div>
+                <div class="eq">+</div>
+                <div><span>Person Brain</span><b>NUWA Distillation</b></div>
+                <div class="eq">=</div>
+                <div class="result"><span>Virtual Expert</span><b>可工作的領域專家</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="resource-row">
+          <div class="resource-head">
+            <div>
+              <div class="chapter-kicker">任務入口</div>
+              <h3>今日實戰筆記與知識素材</h3>
+            </div>
+            <a class="btn btn-line-dark" href="https://hackmd.io/@vVHC1jffQWuFZd6HVu7sFg/r1odOHXDfx" target="_blank" rel="noopener">開啟 HackMD</a>
+          </div>
+
+          <div class="resource-panels">
+            <article class="resource-panel big">
+              <div class="resource-tag">Source Pack</div>
+              <h4>NotebookLM 知識來源：上傳的壓縮檔</h4>
+              <p>本次上課已提供完整素材包，可作為 NotebookLM 上傳資料與 Handoff 對照來源。</p>
+              <a class="btn btn-fill small" href="downloads/自動化團隊.zip" download>下載自動化團隊.zip</a>
+            </article>
+
+            <article class="resource-panel">
+              <div class="resource-tag">PLC</div>
+              <h4>Martin 的知識底座</h4>
+              <p>涵蓋 IEC、Siemens、Rockwell、OPC UA 等 PLC 公開知識。</p>
+              <a href="downloads/plc-handoff-package.md" download>下載 plc-handoff-package.md</a>
+            </article>
+
+            <article class="resource-panel">
+              <div class="resource-tag">IT / OT</div>
+              <h4>Ken 的知識底座</h4>
+              <p>聚焦 OT Security、工業整合、OPC UA 與資料治理觀點。</p>
+              <a href="downloads/nuwa-handoff-package.md" download>下載 nuwa-handoff-package.md</a>
+            </article>
+
+            <article class="resource-panel">
+              <div class="resource-tag">Command Center</div>
+              <h4>Tony 的知識底座</h4>
+              <p>涵蓋 Dashboard、KPI、Monitoring、Alerting 與 Drill-down。</p>
+              <a href="downloads/command-center-expert-nuwa-handoff-package.md" download>下載 command-center-expert-nuwa-handoff-package.md</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="install-row">
+          <div class="install-card">
+            <div class="chapter-kicker">公會技能欄</div>
+            <h3>在 Claude Code 安裝 NUWA Skill</h3>
+            <button class="copy-btn" data-copy="nuwa-install">複製</button>
+            <pre id="nuwa-install"><code>來源：
+D:\一人公司\nuwa-skill-main.zip
+
+目標：
+D:\企業大腦\.claude\skills\nuwa-skill\
+
+最終必須直接存在：
+D:\企業大腦\.claude\skills\nuwa-skill\SKILL.md</code></pre>
+          </div>
+
+          <div class="install-card">
+            <div class="chapter-kicker">公會導師提示</div>
+            <h3>今天要讓學生看懂的不是指令，而是整體方法</h3>
+            <ul class="teaching-points">
+              <li>先整理知識，不要先模仿專家。</li>
+              <li>Handoff 是 Knowledge，NUWA 蒸餾的是 Expert Thinking。</li>
+              <li>最後 Skill 不是「很會講話」，而是「知道自己該回答什麼」。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="distill-grid">
+          <article class="distill-card">
+            <div class="distill-head"><span>01</span><h4>PLC 專家｜Hugh Jack → Martin</h4></div>
+            <button class="copy-btn" data-copy="prompt-plc">複製</button>
+            <pre id="prompt-plc"><code>請使用 NUWA 蒸餾《Automating Manufacturing Systems with PLCs》的作者 Hugh Jack 博士。蒸餾時除公開可驗證的 Hugh Jack 資料外，請擴充參考 D:\企業大腦\自動化團隊\01_PLC\plc-handoff-package.md 中的 PLC 領域知識，最終產出一個可作為「PLC 專家」使用的 Skill。Hugh Jack 的人物資料與 handoff 中的領域知識請保留來源區別。</code></pre>
+          </article>
+
+          <article class="distill-card">
+            <div class="distill-head"><span>02</span><h4>IT / OT｜Gregor Hohpe → Ken</h4></div>
+            <button class="copy-btn" data-copy="prompt-itot">複製</button>
+            <pre id="prompt-itot"><code>請使用 NUWA 蒸餾《The Software Architect Elevator》作者 Gregor Hohpe。蒸餾時除公開可驗證的 Gregor Hohpe 資料外，請擴充參考 D:\企業大腦\自動化團隊\02_ITOT\nuwa-handoff-package.md 中的 IT / OT 領域知識，最終產出一個可作為「IT / OT 整合架構師」使用的 Skill。Gregor Hohpe 的人物資料與 handoff 中的領域知識請保留來源區別。</code></pre>
+          </article>
+
+          <article class="distill-card">
+            <div class="distill-head"><span>03</span><h4>戰情室｜Stephen Few → Tony</h4></div>
+            <button class="copy-btn" data-copy="prompt-war">複製</button>
+            <pre id="prompt-war"><code>請使用 NUWA 蒸餾《Information Dashboard Design》作者 Stephen Few。蒸餾時除公開可驗證的 Stephen Few 資料外，請擴充參考 D:\企業大腦\自動化團隊\03_WarRoom\command-center-expert-nuwa-handoff-package.md 中的戰情室領域知識，最終產出一個可作為「戰情室專家」使用的 Skill。Stephen Few 的人物資料與 handoff 中的領域知識請保留來源區別。</code></pre>
+          </article>
+        </div>
+
+        <div class="team-band">
+          <div class="team-title">公會小隊已編成：Automation Expert Party</div>
+          <div class="team-members">
+            <div><b>Martin</b><span>PLC / Sequence / Interlock / Fault</span></div>
+            <div><b>Ken</b><span>IT / OT / OPC UA / Integration / Security</span></div>
+            <div><b>Tony</b><span>KPI / Dashboard / Monitoring / Alert</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="closing" class="chapter parchment-panel final-chapter">
+        <div class="chapter-head final-head">
+          <div class="chapter-no">05</div>
+          <div>
+            <div class="chapter-kicker">Guild Chapter 05 / 終章</div>
+            <h2>成功的關鍵，還是原始知識的準備</h2>
+            <p>工具可以很強，但如果知識來源不乾淨、不完整、沒有邊界，最後只會得到一個很會說話但不可靠的 AI。</p>
+          </div>
+        </div>
+
+        <div class="end-scroll">
+          <div class="quote-medallion">Guild Chronicle / 終章箴言</div>
+          <div class="quote-big">好的企業大腦，不是知道所有答案，<br>而是知道答案從哪裡來，<br>也知道什麼時候不該回答。</div>
+        </div>
+
+        <div class="closing-layout fixed">
+          <div class="closing-panel">
+            <h3>真正重要的四件事</h3>
+            <div class="closing-list">
+              <div><span>1</span><div><b>來源要對</b><p>官方、原廠、標準、真正的專家資料。</p></div></div>
+              <div><span>2</span><div><b>範圍要清楚</b><p>知道能回答什麼，也知道哪些不能直接猜。</p></div></div>
+              <div><span>3</span><div><b>衝突要保留</b><p>不同平台、不同方法、不同條件不要硬統一。</p></div></div>
+              <div><span>4</span><div><b>證據要能追</b><p>每個重要規則都要能回到來源。</p></div></div>
+            </div>
+          </div>
+
+          <div class="closing-panel dark side-note">
+            <h3>最終提醒</h3>
+            <p>NotebookLM 可以幫你整理，NUWA 可以幫你抽取專家思維，Claude Code 可以讓 Skill 工作；但如果原始來源錯、缺、舊、沒有邊界，最後只會得到一個「很會講話，但不值得相信」的專家。</p>
+            <div class="small-seal">Knowledge before AI</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <button class="fab" aria-label="回到頂端">↑</button>
+  <script src="assets/app.js"></script>
+</body>
+</html>
